@@ -1,0 +1,72 @@
+body {
+    font-family: sans-serif;
+    background: #f5f5f5;
+    padding: 20px;
+  }
+  
+  .container {
+    max-width: 500px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  #search, #taskInput, #taskDate {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+  }
+  
+  .add-task {
+    display: flex;
+    gap: 5px;
+  }
+  
+  .add-task input[type="text"] {
+    flex: 2;
+  }
+  
+  .add-task input[type="datetime-local"] {
+    flex: 1.2;
+  }
+  
+  #addTaskBtn {
+    flex: 0.6;
+    cursor: pointer;
+  }
+  
+  .task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fafafa;
+    margin-bottom: 5px;
+    padding: 8px;
+    border-radius: 5px;
+  }
+  
+  .task span.highlight {
+    background: yellow;
+  }
+  
+  .task input[type="text"] {
+    width: 80%;
+    padding: 4px;
+  }
+  
+  button.delete {
+    background: none;
+    border: none;
+    color: #c00;
+    font-size: 1.2em;
+    cursor: pointer;
+  }
+
+  
