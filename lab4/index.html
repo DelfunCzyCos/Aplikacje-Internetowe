@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pogoda</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Pogoda</h1>
+        </header>
+
+        <form id="weatherForm" class="search" onsubmit="return false;">
+            <label for="cityInput" class="visually-hidden">Miasto</label>
+            <input type="text" id="cityInput" placeholder="Wprowadź miasto" autocomplete="off" />
+            <button id="weatherBtn" type="button">sprawdź pogodę</button>
+        </form>
+
+        <main>
+            <section id="currentWeather" class="card" hidden></section>
+			<section id="forecast" class="card" hidden></section>
+        </main>
+
+        <footer class="footer">
+            <small>Źródło danych: OpenWeatherMap</small>
+        </footer>
+    </div>
+
+    <script src="skrypt.js"></script>
+</body>
+</html>
